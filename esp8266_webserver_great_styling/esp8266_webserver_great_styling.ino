@@ -1,8 +1,8 @@
 #include <ESP8266WiFi.h>
 
 // 🔧 WiFi credentials
-const char* ssid = "MY_SSID";
-const char* password = "anuragini1234";
+const char* ssid = "YOUR_SSID";
+const char* password = "YOUR_PASSWORD";
 
 // 🌐 Web server runs on port 80
 WiFiServer server(80);
